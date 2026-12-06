@@ -47,7 +47,7 @@ Full analysis: [client-alignment-assessment.md](./client-alignment-assessment.md
 | 11-learnings       | `@vitruvius/ai`     | #26 | Distill + priming                       |
 | 12-cad-ingest      | `@vitruvius/cad`    | #29 | STEP/mesh priming (`BomItem` CAD shape) |
 
-Docs alignment (assessment revision 2, spec stubs 13–17): [#31](https://github.com/VentiliiCondivisoOrganization/vitruvius/pull/31) merged.
+Docs alignment (assessment revision 2, spec stubs 13–17): [#31](https://github.com/VentiliiCondivisoOrganization/vitruvius_0.1/pull/31) merged.
 
 ## Phase 1 slices (shipped)
 

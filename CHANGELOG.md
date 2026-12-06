@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.10](https://github.com/VentiliiCondivisoOrganization/vitruvius_0.1/compare/v0.2.9...v0.2.10) (2026-12-06)
+
+
+### Documentation
+
+* **repo:** point the old links at this repository, not the new vitruvius ([#103](https://github.com/VentiliiCondivisoOrganization/vitruvius_0.1/issues/103)) ([391f00d](https://github.com/VentiliiCondivisoOrganization/vitruvius_0.1/commit/391f00db7e75158c2ba4fb0ba76b5217362035f3))
+
 ## [0.2.9](https://github.com/VentiliiCondivisoOrganization/vitruvius_0.1/compare/v0.2.8...v0.2.9) (2026-11-04)
 
 
